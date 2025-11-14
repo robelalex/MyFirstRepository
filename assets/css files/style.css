@@ -231,6 +231,18 @@ header button a {
   font-size: 14px;
 }
 
+.bounce {
+  animation: bounce 2s infinite ease-in-out;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
 
 /* take action section style */
 
@@ -357,6 +369,27 @@ footer .lower .icons {
 
 footer hr {
   margin-inline: 130px;
+}
+
+.alternate-text {
+  animation: color-alternate 3s infinite;
+}
+
+.alternate-text:nth-child(1) {
+  color: var(--secondary-clr);
+}
+
+.alternate-text:nth-child(2) {
+  color: var(--big-text-clr);
+}
+
+@keyframes color-alternate {
+  0%, 100% {
+    color: var(--big-text-clr);
+  }
+  50% {
+    color: var(--secondary-clr);]
+  }
 }
 
 
